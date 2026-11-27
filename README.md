@@ -107,6 +107,8 @@ Expected output: `7/7` hold-out variety presets matched (`95.86%–99.60%` confi
 
 ### 3. Launch the Interactive Streamlit Web Demo
 ```bash
+
+Creators - Akhil Jobbi and Shorya Jain
 streamlit run app.py
 ```
 The app provides three tabs:
