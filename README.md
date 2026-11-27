@@ -108,10 +108,11 @@ Expected output: `7/7` hold-out variety presets matched (`95.86%–99.60%` confi
 ### 3. Launch the Interactive Streamlit Web Demo
 ```bash
 
-Creators - Akhil Jobbi and Shorya Jain
+
 streamlit run app.py
 ```
 The app provides three tabs:
 - **Single Grain Predictor:** Interactive controls for all 16 features, 7 real hold-out variety presets, and live class probability bars.
 - **Batch CSV Inference:** Upload bulk CSV feature files (auto-normalizes raw UCI column typos like `AspectRation` and `roundness`) and download predictions.
 - **Dataset & Model Card:** Interactive inspection of dataset summary, 5-fold CV results, hold-out metrics, and feature definitions.
+- Creators - Akhil Jobbi and Shorya Jain
